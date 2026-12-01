@@ -1,0 +1,103 @@
+2026-12-01 04:07:34,955 INFO === Run: today=2026-12-01  signal_date=2026-11-30 ===
+2026-12-01 04:07:34,955 INFO Fetching historical price data...
+2026-12-01 04:07:37,130 ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CCRN"}}}
+2026-12-01 04:07:37,202 ERROR $CCRN: possibly delisted; no timezone found
+2026-12-01 04:07:37,328 ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CCRN"}}}
+2026-12-01 04:07:37,386 ERROR $CCRN: possibly delisted; no timezone found
+2026-12-01 04:07:37,386 ERROR 
+1 Failed download:
+2026-12-01 04:07:37,386 ERROR ['CCRN']: possibly delisted; no timezone found
+2026-12-01 04:07:39,218 INFO Using signal bar: 2026-11-30
+2026-12-01 04:07:39,218 INFO Fetching today's opens for 33 tickers...
+2026-12-01 04:07:39,352 ERROR $JACK: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,355 ERROR $ANGI: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,355 ERROR $DRVN: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,357 ERROR $PLAY: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,452 ERROR $POWI: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,454 ERROR $PTLO: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,457 ERROR $SM: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,457 ERROR $WHD: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,554 ERROR $AGEN: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,556 ERROR $REI: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,557 ERROR $IRWD: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,568 ERROR $SJT: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,653 ERROR $GPOR: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,655 ERROR $CATO: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,657 ERROR $TBI: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,658 ERROR $TTGT: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,784 ERROR $RMNI: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,789 ERROR $MYGN: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,790 ERROR $ACAD: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,794 ERROR $NVAX: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,880 ERROR $HLIO: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,884 ERROR $INVA: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,887 ERROR $VET: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,891 ERROR $DIN: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,981 ERROR $PRAX: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,983 ERROR $EGHT: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,984 ERROR $YEXT: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:39,987 ERROR $FATE: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:40,083 ERROR $AMPY: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:40,086 ERROR $KELYA: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:40,087 ERROR $BMBL: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:40,088 ERROR $NCNO: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:40,203 ERROR $GSHD: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:40,204 ERROR 
+33 Failed downloads:
+2026-12-01 04:07:40,204 ERROR ['JACK', 'ANGI', 'DRVN', 'PLAY', 'POWI', 'PTLO', 'SM', 'WHD', 'AGEN', 'REI', 'IRWD', 'SJT', 'GPOR', 'CATO', 'TBI', 'TTGT', 'RMNI', 'MYGN', 'ACAD', 'NVAX', 'HLIO', 'INVA', 'VET', 'DIN', 'PRAX', 'EGHT', 'YEXT', 'FATE', 'AMPY', 'KELYA', 'BMBL', 'NCNO', 'GSHD']: Data doesn't exist for startDate = 1796101200, endDate = 1796187600
+2026-12-01 04:07:40,208 INFO Got opens for 0 tickers.
+2026-12-01 04:07:40,208 INFO --- Processing 0 pending entries ---
+2026-12-01 04:07:40,208 INFO --- Checking exits for 4 open positions ---
+2026-12-01 04:07:40,209 WARNING No H/L for CCRN on 2026-11-30 — skipping exit check
+2026-12-01 04:07:40,209 INFO TRAIL   IRWD: low=5.15 <= trail=5.23 (peak=5.45)
+2026-12-01 04:07:40,209 INFO HOLD    YEXT: close=7.66  entry=7.34  peak=7.74  stop=6.90  tp=8.44
+2026-12-01 04:07:40,209 INFO HOLD    BMBL: close=6.00  entry=5.99  peak=6.03  stop=5.63  tp=6.89
+2026-12-01 04:07:40,209 INFO CLOSED  IRWD   [trailing_stop]: 176.5577 sh @ $5.23  P&L=$+48.44 (+5.54%)  entry=$4.95
+2026-12-01 04:07:40,209 INFO --- Generating signals for 2026-11-30 ---
+2026-12-01 04:07:41,328 INFO --- Signal evaluation: 33 candidates ---
+2026-12-01 04:07:41,328 INFO EVAL-FAIL IRWD: rank=1.000  reason=[above_5ma=+0.039]
+2026-12-01 04:07:41,328 INFO EVAL-FAIL SJT: rank=0.970  reason=[above_5ma=+0.046 | vol_ratio=0.48<1.2]
+2026-12-01 04:07:41,328 INFO EVAL-FAIL PRAX: rank=0.939  reason=[above_5ma=+0.069]
+2026-12-01 04:07:41,328 INFO EVAL-FAIL PTLO: rank=0.909  reason=[above_5ma=+0.005 | vol_ratio=0.78<1.2]
+2026-12-01 04:07:41,328 INFO EVAL-PASS TBI: rank=0.879  vol_ratio=1.35  pct_from_5ma=-0.002
+2026-12-01 04:07:41,328 INFO EVAL-FAIL JACK: rank=0.849  reason=[above_5ma=+0.052]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL RMNI: rank=0.818  reason=[above_5ma=+0.060]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL YEXT: rank=0.788  reason=[above_5ma=+0.014 | vol_ratio=1.17<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL DIN: rank=0.758  reason=[above_5ma=+0.009 | vol_ratio=0.88<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL BMBL: rank=0.727  reason=[above_5ma=+0.002]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL POWI: rank=0.697  reason=[momentum_rank=0.697<0.7 | above_5ma=+0.032 | vol_ratio=0.74<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL EGHT: rank=0.667  reason=[momentum_rank=0.667<0.7 | above_5ma=+0.012 | vol_ratio=1.08<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL WHD: rank=0.636  reason=[momentum_rank=0.636<0.7 | above_5ma=+0.031 | vol_ratio=0.93<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL GPOR: rank=0.606  reason=[momentum_rank=0.606<0.7 | above_5ma=+0.015 | vol_ratio=0.72<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL NCNO: rank=0.576  reason=[momentum_rank=0.576<0.7]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL AGEN: rank=0.545  reason=[momentum_rank=0.545<0.7 | above_5ma=+0.031 | vol_ratio=1.02<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL GSHD: rank=0.515  reason=[momentum_rank=0.515<0.7 | vol_ratio=0.84<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL MYGN: rank=0.485  reason=[momentum_rank=0.485<0.7 | above_5ma=+0.013 | vol_ratio=0.51<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL DRVN: rank=0.455  reason=[momentum_rank=0.455<0.7 | vol_ratio=0.80<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL ACAD: rank=0.424  reason=[momentum_rank=0.424<0.7 | vol_ratio=0.62<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL INVA: rank=0.394  reason=[momentum_rank=0.394<0.7 | vol_ratio=1.00<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL ANGI: rank=0.364  reason=[momentum_rank=0.364<0.7 | above_5ma=+0.053 | vol_ratio=0.78<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL PLAY: rank=0.333  reason=[momentum_rank=0.333<0.7 | above_5ma=+0.077]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL AMPY: rank=0.303  reason=[momentum_rank=0.303<0.7 | above_5ma=+0.022 | vol_ratio=0.51<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL NVAX: rank=0.273  reason=[momentum_rank=0.273<0.7 | above_5ma=+0.038 | vol_ratio=0.93<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL CATO: rank=0.242  reason=[momentum_rank=0.242<0.7 | above_5ma=+0.021 | vol_ratio=0.41<1.2]
+2026-12-01 04:07:41,329 INFO EVAL-FAIL VET: rank=0.212  reason=[momentum_rank=0.212<0.7 | above_5ma=+0.052 | vol_ratio=1.17<1.2]
+2026-12-01 04:07:41,330 INFO EVAL-FAIL KELYA: rank=0.182  reason=[momentum_rank=0.182<0.7 | vol_ratio=0.78<1.2]
+2026-12-01 04:07:41,330 INFO EVAL-FAIL SM: rank=0.151  reason=[momentum_rank=0.151<0.7 | above_5ma=+0.024 | vol_ratio=0.73<1.2]
+2026-12-01 04:07:41,330 INFO EVAL-FAIL REI: rank=0.121  reason=[momentum_rank=0.121<0.7 | above_5ma=+0.002 | vol_ratio=0.73<1.2]
+2026-12-01 04:07:41,330 INFO EVAL-FAIL HLIO: rank=0.091  reason=[momentum_rank=0.091<0.7 | above_5ma=+0.001 | vol_ratio=0.61<1.2]
+2026-12-01 04:07:41,330 INFO EVAL-FAIL TTGT: rank=0.061  reason=[momentum_rank=0.061<0.7]
+2026-12-01 04:07:41,330 INFO EVAL-FAIL FATE: rank=0.030  reason=[momentum_rank=0.030<0.7 | above_5ma=+0.053 | vol_ratio=0.55<1.2]
+2026-12-01 04:07:41,330 INFO --- 1 signals fired ---
+2026-12-01 04:07:41,330 INFO QUEUED  TBI: rank=0.879  size=$893.94 → fill tomorrow at open
+2026-12-01 04:07:41,331 INFO 
+--------------------------------------------------------------
+  DATE         : 2026-12-01
+  CASH         : $    7,137.42
+  POSITION VAL : $    1,801.94
+  EQUITY       : $    8,939.36
+  OPEN POS     : 3 held  |  1 pending
+  DAILY P&L    : $      +48.44
+  TOTAL P&L    : $      -22.99  (-10.61%)
+  TRADES TODAY : 1
+--------------------------------------------------------------

@@ -1,5 +1,5 @@
 {
-  "cash": 6215.282384232446,
+  "cash": 7137.41658653801,
   "initial_capital": 10000.0,
   "start_date": "2026-05-19",
   "open_positions": {
@@ -9,26 +9,26 @@
       "entry_date": "2026-05-20",
       "peak_price": 13.270000457763672
     },
-    "IRWD": {
-      "shares": 176.55774167582314,
-      "entry_price": 4.953712309122086,
-      "entry_date": "2026-11-24",
-      "peak_price": 5.210000038146973
-    },
     "YEXT": {
       "shares": 119.23066803767883,
       "entry_price": 7.335497423648834,
       "entry_date": "2026-11-24",
-      "peak_price": 7.605000019073486
+      "peak_price": 7.739999771118164
     },
     "BMBL": {
       "shares": 148.10594366312063,
       "entry_price": 5.994492270946503,
       "entry_date": "2026-11-27",
-      "peak_price": 5.994492270946503
+      "peak_price": 6.03000020980835
     }
   },
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "ticker": "TBI",
+      "dollar_size": 893.9359147492198,
+      "atr_abs": 0.7605
+    }
+  ],
   "cooldown_until": {
     "PLAY": "2026-11-27",
     "TBI": "2026-07-04",
@@ -46,6 +46,6 @@
     "NCNO": "2026-12-01",
     "RMNI": "2026-12-05"
   },
-  "total_pnl": -71.43012274148484,
-  "total_trades": 39
+  "total_pnl": -22.989121386678313,
+  "total_trades": 40
 }
