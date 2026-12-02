@@ -1,5 +1,5 @@
 {
-  "cash": 7137.41658653801,
+  "cash": 6242.586735874042,
   "initial_capital": 10000.0,
   "start_date": "2026-05-19",
   "open_positions": {
@@ -13,22 +13,22 @@
       "shares": 119.23066803767883,
       "entry_price": 7.335497423648834,
       "entry_date": "2026-11-24",
-      "peak_price": 7.739999771118164
+      "peak_price": 7.769999980926514
     },
     "BMBL": {
       "shares": 148.10594366312063,
       "entry_price": 5.994492270946503,
       "entry_date": "2026-11-27",
       "peak_price": 6.03000020980835
+    },
+    "TBI": {
+      "shares": 77.67530132828377,
+      "entry_price": 11.508625,
+      "entry_date": "2026-12-02",
+      "peak_price": 11.508625
     }
   },
-  "pending_entries": [
-    {
-      "ticker": "TBI",
-      "dollar_size": 893.9359147492198,
-      "atr_abs": 0.7605
-    }
-  ],
+  "pending_entries": [],
   "cooldown_until": {
     "PLAY": "2026-11-27",
     "TBI": "2026-07-04",
