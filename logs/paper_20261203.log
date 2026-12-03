@@ -1,0 +1,70 @@
+2026-12-03 16:01:39,901 INFO === Run: today=2026-12-03  signal_date=2026-12-02 ===
+2026-12-03 16:01:39,901 INFO Fetching historical price data...
+2026-12-03 16:01:42,773 ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CCRN"}}}
+2026-12-03 16:01:42,858 ERROR $CCRN: possibly delisted; no timezone found
+2026-12-03 16:01:42,988 ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CCRN"}}}
+2026-12-03 16:01:43,046 ERROR $CCRN: possibly delisted; no timezone found
+2026-12-03 16:01:43,047 ERROR 
+1 Failed download:
+2026-12-03 16:01:43,047 ERROR ['CCRN']: possibly delisted; no timezone found
+2026-12-03 16:01:43,934 ERROR $DOMO: possibly delisted; no price data found  (1d 2025-12-03 -> 2026-12-03)
+2026-12-03 16:01:43,936 ERROR $DOMO: possibly delisted; no price data found  (1d 2025-12-03 -> 2026-12-03)
+2026-12-03 16:01:43,936 ERROR 
+1 Failed download:
+2026-12-03 16:01:43,936 ERROR ['DOMO']: possibly delisted; no price data found  (1d 2025-12-03 -> 2026-12-03)
+2026-12-03 16:01:45,029 INFO Using signal bar: 2026-12-02
+2026-12-03 16:01:45,030 INFO Fetching today's opens for 33 tickers...
+2026-12-03 16:01:45,531 INFO Got opens for 33 tickers.
+2026-12-03 16:01:45,531 INFO --- Processing 0 pending entries ---
+2026-12-03 16:01:45,531 INFO --- Checking exits for 4 open positions ---
+2026-12-03 16:01:45,532 WARNING No H/L for CCRN on 2026-12-02 — skipping exit check
+2026-12-03 16:01:45,532 INFO HOLD    YEXT: close=7.76  entry=7.34  peak=7.87  stop=6.90  tp=8.44
+2026-12-03 16:01:45,532 INFO HOLD    BMBL: close=6.00  entry=5.99  peak=6.03  stop=5.63  tp=6.89
+2026-12-03 16:01:45,532 INFO HOLD    TBI: close=11.55  entry=11.51  peak=11.55  stop=10.82  tp=13.23
+2026-12-03 16:01:45,532 INFO --- Generating signals for 2026-12-02 ---
+2026-12-03 16:01:46,714 INFO --- Signal evaluation: 33 candidates ---
+2026-12-03 16:01:46,714 INFO EVAL-FAIL IRWD: rank=1.000  reason=[above_5ma=+0.121]
+2026-12-03 16:01:46,714 INFO EVAL-FAIL SJT: rank=0.970  reason=[above_5ma=+0.009 | vol_ratio=0.24<1.2]
+2026-12-03 16:01:46,714 INFO EVAL-FAIL PRAX: rank=0.939  reason=[above_5ma=+0.076]
+2026-12-03 16:01:46,714 INFO EVAL-FAIL TBI: rank=0.909  reason=[above_5ma=+0.006 | vol_ratio=0.92<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL PTLO: rank=0.879  reason=[above_5ma=+0.004 | vol_ratio=0.80<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL RMNI: rank=0.849  reason=[above_5ma=+0.049]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL AGEN: rank=0.818  reason=[above_5ma=+0.116 | vol_ratio=1.13<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL JACK: rank=0.788  reason=[vol_ratio=1.20<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL DIN: rank=0.758  reason=[above_5ma=+0.004 | vol_ratio=1.05<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL YEXT: rank=0.727  reason=[above_5ma=+0.011 | vol_ratio=0.74<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL WHD: rank=0.697  reason=[momentum_rank=0.697<0.7 | above_5ma=+0.002 | vol_ratio=0.58<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL BMBL: rank=0.667  reason=[momentum_rank=0.667<0.7 | above_5ma=+0.001 | vol_ratio=0.47<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL ANGI: rank=0.636  reason=[momentum_rank=0.636<0.7 | above_5ma=+0.059 | vol_ratio=0.56<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL MYGN: rank=0.606  reason=[momentum_rank=0.606<0.7 | above_5ma=+0.043 | vol_ratio=0.54<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL GPOR: rank=0.576  reason=[momentum_rank=0.576<0.7 | above_5ma=+0.013 | vol_ratio=0.49<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL EGHT: rank=0.545  reason=[momentum_rank=0.545<0.7 | vol_ratio=0.71<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL DRVN: rank=0.515  reason=[momentum_rank=0.515<0.7 | vol_ratio=0.43<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL POWI: rank=0.485  reason=[momentum_rank=0.485<0.7 | vol_ratio=0.89<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL NCNO: rank=0.455  reason=[momentum_rank=0.455<0.7]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL AMPY: rank=0.424  reason=[momentum_rank=0.424<0.7 | vol_ratio=0.63<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL INVA: rank=0.394  reason=[momentum_rank=0.394<0.7 | above_5ma=+0.006]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL VET: rank=0.364  reason=[momentum_rank=0.364<0.7 | above_5ma=+0.028]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL ACAD: rank=0.333  reason=[momentum_rank=0.333<0.7 | vol_ratio=0.76<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL NVAX: rank=0.303  reason=[momentum_rank=0.303<0.7 | above_5ma=+0.017 | vol_ratio=0.61<1.2]
+2026-12-03 16:01:46,715 INFO EVAL-FAIL SM: rank=0.273  reason=[momentum_rank=0.273<0.7 | above_5ma=+0.029 | vol_ratio=0.71<1.2]
+2026-12-03 16:01:46,716 INFO EVAL-FAIL REI: rank=0.242  reason=[momentum_rank=0.242<0.7 | above_5ma=+0.027 | vol_ratio=0.59<1.2]
+2026-12-03 16:01:46,716 INFO EVAL-FAIL GSHD: rank=0.212  reason=[momentum_rank=0.212<0.7 | vol_ratio=0.76<1.2]
+2026-12-03 16:01:46,716 INFO EVAL-FAIL KELYA: rank=0.182  reason=[momentum_rank=0.182<0.7 | vol_ratio=1.12<1.2]
+2026-12-03 16:01:46,716 INFO EVAL-FAIL CATO: rank=0.151  reason=[momentum_rank=0.151<0.7 | above_5ma=+0.002 | vol_ratio=0.43<1.2]
+2026-12-03 16:01:46,716 INFO EVAL-FAIL PLAY: rank=0.121  reason=[momentum_rank=0.121<0.7 | vol_ratio=1.17<1.2]
+2026-12-03 16:01:46,716 INFO EVAL-FAIL HLIO: rank=0.091  reason=[momentum_rank=0.091<0.7 | above_5ma=+0.004 | vol_ratio=0.42<1.2]
+2026-12-03 16:01:46,716 INFO EVAL-FAIL TTGT: rank=0.061  reason=[momentum_rank=0.061<0.7 | vol_ratio=0.54<1.2]
+2026-12-03 16:01:46,716 INFO EVAL-FAIL FATE: rank=0.030  reason=[momentum_rank=0.030<0.7 | above_5ma=+0.017 | vol_ratio=0.48<1.2]
+2026-12-03 16:01:46,716 INFO --- 0 signals fired ---
+2026-12-03 16:01:46,717 INFO 
+--------------------------------------------------------------
+  DATE         : 2026-12-03
+  CASH         : $    6,242.59
+  POSITION VAL : $    2,711.02
+  EQUITY       : $    8,953.60
+  OPEN POS     : 4 held  |  0 pending
+  DAILY P&L    : $       +0.00
+  TOTAL P&L    : $      -22.99  (-10.46%)
+  TRADES TODAY : 0
+--------------------------------------------------------------
