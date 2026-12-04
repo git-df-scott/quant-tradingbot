@@ -1,0 +1,70 @@
+2026-12-04 21:35:21,054 INFO === Run: today=2026-12-04  signal_date=2026-12-03 ===
+2026-12-04 21:35:21,054 INFO Fetching historical price data...
+2026-12-04 21:35:25,300 ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CCRN"}}}
+2026-12-04 21:35:25,451 ERROR $CCRN: possibly delisted; no timezone found
+2026-12-04 21:35:25,837 ERROR HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CCRN"}}}
+2026-12-04 21:35:25,921 ERROR $CCRN: possibly delisted; no timezone found
+2026-12-04 21:35:25,921 ERROR 
+1 Failed download:
+2026-12-04 21:35:25,921 ERROR ['CCRN']: possibly delisted; no timezone found
+2026-12-04 21:35:27,708 ERROR $DOMO: possibly delisted; no price data found  (1d 2025-12-04 -> 2026-12-04)
+2026-12-04 21:35:27,709 ERROR $DOMO: possibly delisted; no price data found  (1d 2025-12-04 -> 2026-12-04)
+2026-12-04 21:35:27,710 ERROR 
+1 Failed download:
+2026-12-04 21:35:27,710 ERROR ['DOMO']: possibly delisted; no price data found  (1d 2025-12-04 -> 2026-12-04)
+2026-12-04 21:35:29,718 INFO Using signal bar: 2026-12-03
+2026-12-04 21:35:29,718 INFO Fetching today's opens for 33 tickers...
+2026-12-04 21:35:30,657 INFO Got opens for 33 tickers.
+2026-12-04 21:35:30,657 INFO --- Processing 0 pending entries ---
+2026-12-04 21:35:30,657 INFO --- Checking exits for 4 open positions ---
+2026-12-04 21:35:30,657 WARNING No H/L for CCRN on 2026-12-03 — skipping exit check
+2026-12-04 21:35:30,657 INFO HOLD    YEXT: close=7.44  entry=7.34  peak=7.87  stop=6.90  tp=8.44
+2026-12-04 21:35:30,658 INFO HOLD    BMBL: close=6.01  entry=5.99  peak=6.03  stop=5.63  tp=6.89
+2026-12-04 21:35:30,658 INFO HOLD    TBI: close=11.46  entry=11.51  peak=11.65  stop=10.82  tp=13.23
+2026-12-04 21:35:30,658 INFO --- Generating signals for 2026-12-03 ---
+2026-12-04 21:35:32,577 INFO --- Signal evaluation: 33 candidates ---
+2026-12-04 21:35:32,578 INFO EVAL-FAIL SJT: rank=1.000  reason=[above_5ma=+0.016 | vol_ratio=0.52<1.2]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL IRWD: rank=0.970  reason=[above_5ma=+0.073]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL PRAX: rank=0.939  reason=[above_5ma=+0.015 | vol_ratio=1.12<1.2]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL TBI: rank=0.909  reason=[vol_ratio=0.71<1.2]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL PTLO: rank=0.879  reason=[above_5ma=+0.013 | vol_ratio=0.73<1.2]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL WHD: rank=0.849  reason=[vol_ratio=0.91<1.2]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL RMNI: rank=0.818  reason=[above_5ma=+0.035]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL AGEN: rank=0.788  reason=[above_5ma=+0.062 | vol_ratio=0.66<1.2]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL DIN: rank=0.758  reason=[vol_ratio=0.86<1.2]
+2026-12-04 21:35:32,578 INFO EVAL-FAIL VET: rank=0.727  reason=[vol_ratio=0.59<1.2]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL GPOR: rank=0.697  reason=[momentum_rank=0.697<0.7 | above_5ma=+0.003 | vol_ratio=0.89<1.2]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL BMBL: rank=0.667  reason=[momentum_rank=0.667<0.7 | above_5ma=+0.001]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL JACK: rank=0.636  reason=[momentum_rank=0.636<0.7 | vol_ratio=1.17<1.2]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL AMPY: rank=0.606  reason=[momentum_rank=0.606<0.7 | vol_ratio=0.31<1.2]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL POWI: rank=0.576  reason=[momentum_rank=0.576<0.7 | above_5ma=+0.016 | vol_ratio=0.72<1.2]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL YEXT: rank=0.545  reason=[momentum_rank=0.545<0.7]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL SM: rank=0.515  reason=[momentum_rank=0.515<0.7 | vol_ratio=0.90<1.2]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL MYGN: rank=0.485  reason=[momentum_rank=0.485<0.7 | vol_ratio=0.76<1.2]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL DRVN: rank=0.455  reason=[momentum_rank=0.455<0.7 | vol_ratio=0.82<1.2]
+2026-12-04 21:35:32,579 INFO EVAL-FAIL EGHT: rank=0.424  reason=[momentum_rank=0.424<0.7 | vol_ratio=1.14<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL INVA: rank=0.394  reason=[momentum_rank=0.394<0.7 | above_5ma=+0.015 | vol_ratio=0.65<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL REI: rank=0.364  reason=[momentum_rank=0.364<0.7 | vol_ratio=0.89<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL ACAD: rank=0.333  reason=[momentum_rank=0.333<0.7 | vol_ratio=0.61<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL NCNO: rank=0.303  reason=[momentum_rank=0.303<0.7]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL NVAX: rank=0.273  reason=[momentum_rank=0.273<0.7 | above_5ma=+0.006 | vol_ratio=0.52<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL GSHD: rank=0.242  reason=[momentum_rank=0.242<0.7 | above_5ma=+0.001 | vol_ratio=0.92<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL CATO: rank=0.212  reason=[momentum_rank=0.212<0.7 | vol_ratio=0.39<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL ANGI: rank=0.182  reason=[momentum_rank=0.182<0.7 | vol_ratio=0.85<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL KELYA: rank=0.151  reason=[momentum_rank=0.151<0.7 | vol_ratio=0.62<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL HLIO: rank=0.121  reason=[momentum_rank=0.121<0.7 | above_5ma=+0.037 | vol_ratio=0.53<1.2]
+2026-12-04 21:35:32,580 INFO EVAL-FAIL PLAY: rank=0.091  reason=[momentum_rank=0.091<0.7 | vol_ratio=0.99<1.2]
+2026-12-04 21:35:32,581 INFO EVAL-FAIL TTGT: rank=0.061  reason=[momentum_rank=0.061<0.7 | vol_ratio=1.11<1.2]
+2026-12-04 21:35:32,581 INFO EVAL-FAIL FATE: rank=0.030  reason=[momentum_rank=0.030<0.7 | vol_ratio=0.63<1.2]
+2026-12-04 21:35:32,581 INFO --- 0 signals fired ---
+2026-12-04 21:35:32,582 INFO 
+--------------------------------------------------------------
+  DATE         : 2026-12-04
+  CASH         : $    6,242.59
+  POSITION VAL : $    2,667.35
+  EQUITY       : $    8,909.94
+  OPEN POS     : 4 held  |  0 pending
+  DAILY P&L    : $       +0.00
+  TOTAL P&L    : $      -22.99  (-10.90%)
+  TRADES TODAY : 0
+--------------------------------------------------------------
