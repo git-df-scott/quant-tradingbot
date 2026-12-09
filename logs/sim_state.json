@@ -1,5 +1,5 @@
 {
-  "cash": 6242.586735874042,
+  "cash": 7333.781405229156,
   "initial_capital": 10000.0,
   "start_date": "2026-05-19",
   "open_positions": {
@@ -8,12 +8,6 @@
       "entry_price": 13.119832156419754,
       "entry_date": "2026-05-20",
       "peak_price": 13.270000457763672
-    },
-    "YEXT": {
-      "shares": 119.23066803767883,
-      "entry_price": 7.335497423648834,
-      "entry_date": "2026-11-24",
-      "peak_price": 7.949999809265137
     },
     "BMBL": {
       "shares": 148.10594366312063,
@@ -28,7 +22,13 @@
       "peak_price": 11.84000015258789
     }
   },
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "ticker": "PRAX",
+      "dollar_size": 912.8038694672192,
+      "atr_abs": 21.3912
+    }
+  ],
   "cooldown_until": {
     "PLAY": "2026-11-27",
     "TBI": "2026-07-04",
@@ -46,6 +46,6 @@
     "NCNO": "2026-12-01",
     "RMNI": "2026-12-05"
   },
-  "total_pnl": -22.989121386678313,
-  "total_trades": 40
+  "total_pnl": 194.68157671442512,
+  "total_trades": 41
 }
