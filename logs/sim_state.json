@@ -27,6 +27,16 @@
       "ticker": "PRAX",
       "dollar_size": 912.8038694672192,
       "atr_abs": 21.3912
+    },
+    {
+      "ticker": "SM",
+      "dollar_size": 912.5004059753305,
+      "atr_abs": 1.3925
+    },
+    {
+      "ticker": "YEXT",
+      "dollar_size": 912.5004059753305,
+      "atr_abs": 0.4027
     }
   ],
   "cooldown_until": {
