@@ -1,5 +1,5 @@
 {
-  "cash": 7333.781405229156,
+  "cash": 4593.238919129857,
   "initial_capital": 10000.0,
   "start_date": "2026-05-19",
   "open_positions": {
@@ -20,25 +20,27 @@
       "entry_price": 11.508625,
       "entry_date": "2026-12-02",
       "peak_price": 11.84000015258789
+    },
+    "PRAX": {
+      "shares": 2.458013939414825,
+      "entry_price": 371.3582965621948,
+      "entry_date": "2026-12-11",
+      "peak_price": 371.3582965621948
+    },
+    "SM": {
+      "shares": 29.89562437926737,
+      "entry_price": 30.522875,
+      "entry_date": "2026-12-11",
+      "peak_price": 30.522875
+    },
+    "YEXT": {
+      "shares": 119.03610466463745,
+      "entry_price": 7.665744847297669,
+      "entry_date": "2026-12-11",
+      "peak_price": 7.665744847297669
     }
   },
-  "pending_entries": [
-    {
-      "ticker": "PRAX",
-      "dollar_size": 912.8038694672192,
-      "atr_abs": 21.3912
-    },
-    {
-      "ticker": "SM",
-      "dollar_size": 912.5004059753305,
-      "atr_abs": 1.3925
-    },
-    {
-      "ticker": "YEXT",
-      "dollar_size": 912.5004059753305,
-      "atr_abs": 0.4027
-    }
-  ],
+  "pending_entries": [],
   "cooldown_until": {
     "PLAY": "2026-11-27",
     "TBI": "2026-07-04",
