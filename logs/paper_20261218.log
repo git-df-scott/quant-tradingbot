@@ -1,0 +1,76 @@
+2026-12-18 18:19:45,743 INFO === Run: today=2026-12-18  signal_date=2026-12-17 ===
+2026-12-18 18:19:45,743 INFO Fetching historical price data...
+2026-12-18 18:19:48,544 ERROR $CCRN: possibly delisted; no timezone found
+2026-12-18 18:19:48,757 ERROR $CCRN: possibly delisted; no timezone found
+2026-12-18 18:19:48,758 ERROR 
+1 Failed download:
+2026-12-18 18:19:48,758 ERROR ['CCRN']: possibly delisted; no timezone found
+2026-12-18 18:19:50,046 ERROR $DOMO: possibly delisted; no price data found  (1d 2025-12-18 -> 2026-12-18)
+2026-12-18 18:19:50,047 ERROR $DOMO: possibly delisted; no price data found  (1d 2025-12-18 -> 2026-12-18)
+2026-12-18 18:19:50,047 ERROR 
+1 Failed download:
+2026-12-18 18:19:50,047 ERROR ['DOMO']: possibly delisted; no price data found  (1d 2025-12-18 -> 2026-12-18)
+2026-12-18 18:19:51,467 INFO Using signal bar: 2026-12-17
+2026-12-18 18:19:51,467 INFO Fetching today's opens for 34 tickers...
+2026-12-18 18:19:51,712 ERROR $LESL: possibly delisted; no price data found  (1d 2026-12-18 -> 2026-12-19)
+2026-12-18 18:19:52,196 ERROR 
+1 Failed download:
+2026-12-18 18:19:52,196 ERROR ['LESL']: possibly delisted; no price data found  (1d 2026-12-18 -> 2026-12-19)
+2026-12-18 18:19:52,207 INFO Got opens for 33 tickers.
+2026-12-18 18:19:52,207 INFO --- Processing 1 pending entries ---
+2026-12-18 18:19:52,207 INFO FILLED  INVA  : 49.4281 sh @ $17.99  cost=$890.27  slip=$0.67
+2026-12-18 18:19:52,207 INFO --- Checking exits for 4 open positions ---
+2026-12-18 18:19:52,207 WARNING No H/L for CCRN on 2026-12-17 — skipping exit check
+2026-12-18 18:19:52,207 INFO HOLD    BMBL: close=6.01  entry=5.99  peak=6.03  stop=5.63  tp=6.89
+2026-12-18 18:19:52,207 INFO TRAIL   SJT: low=4.28 <= trail=4.57 (peak=4.76)
+2026-12-18 18:19:52,207 INFO HOLD    INVA: just entered today
+2026-12-18 18:19:52,207 INFO CLOSED  SJT    [trailing_stop]: 208.8763 sh @ $4.57  P&L=$+61.19 (+6.86%)  entry=$4.27
+2026-12-18 18:19:52,207 INFO --- Generating signals for 2026-12-17 ---
+2026-12-18 18:19:54,136 INFO --- Signal evaluation: 34 candidates ---
+2026-12-18 18:19:54,137 INFO EVAL-FAIL IRWD: rank=1.000  reason=[above_5ma=+0.036]
+2026-12-18 18:19:54,137 INFO EVAL-FAIL PRAX: rank=0.971  reason=[vol_ratio=0.83<1.2]
+2026-12-18 18:19:54,137 INFO EVAL-FAIL AGEN: rank=0.941  reason=[above_5ma=+0.079]
+2026-12-18 18:19:54,137 INFO EVAL-FAIL ACAD: rank=0.912  reason=[above_5ma=+0.026 | vol_ratio=1.00<1.2]
+2026-12-18 18:19:54,137 INFO EVAL-FAIL MYGN: rank=0.882  reason=[above_5ma=+0.076 | vol_ratio=1.14<1.2]
+2026-12-18 18:19:54,137 INFO EVAL-FAIL POWI: rank=0.853  reason=[above_5ma=+0.095]
+2026-12-18 18:19:54,137 INFO EVAL-FAIL FATE: rank=0.824  reason=[above_5ma=+0.061 | vol_ratio=0.51<1.2]
+2026-12-18 18:19:54,137 INFO EVAL-FAIL ANGI: rank=0.794  reason=[above_5ma=+0.035]
+2026-12-18 18:19:54,137 INFO EVAL-PASS HLIO: rank=0.765  vol_ratio=1.39  pct_from_5ma=-0.001
+2026-12-18 18:19:54,138 INFO EVAL-FAIL BMBL: rank=0.735  reason=[above_5ma=+0.001 | vol_ratio=0.46<1.2]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL DRVN: rank=0.706  reason=[above_5ma=+0.025 | vol_ratio=0.97<1.2]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL TBI: rank=0.676  reason=[momentum_rank=0.676<0.7 | above_5ma=+0.043 | vol_ratio=0.85<1.2]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL INVA: rank=0.647  reason=[momentum_rank=0.647<0.7]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL SM: rank=0.618  reason=[momentum_rank=0.618<0.7 | above_5ma=+0.037 | vol_ratio=0.97<1.2]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL YEXT: rank=0.588  reason=[momentum_rank=0.588<0.7 | above_5ma=+0.004 | vol_ratio=0.71<1.2]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL SJT: rank=0.559  reason=[momentum_rank=0.559<0.7 | above_5ma=+0.093 | vol_ratio=1.09<1.2]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL WHD: rank=0.529  reason=[momentum_rank=0.529<0.7 | above_5ma=+0.030]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL VET: rank=0.500  reason=[momentum_rank=0.500<0.7 | above_5ma=+0.014 | vol_ratio=0.76<1.2]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL NVAX: rank=0.471  reason=[momentum_rank=0.471<0.7 | above_5ma=+0.030]
+2026-12-18 18:19:54,138 INFO EVAL-FAIL EGHT: rank=0.441  reason=[momentum_rank=0.441<0.7 | above_5ma=+0.028]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL PLAY: rank=0.412  reason=[momentum_rank=0.412<0.7 | above_5ma=+0.139]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL RMNI: rank=0.382  reason=[momentum_rank=0.382<0.7 | vol_ratio=0.56<1.2]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL DIN: rank=0.353  reason=[momentum_rank=0.353<0.7 | vol_ratio=0.46<1.2]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL REI: rank=0.324  reason=[momentum_rank=0.324<0.7 | above_5ma=+0.032]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL KELYA: rank=0.294  reason=[momentum_rank=0.294<0.7 | above_5ma=+0.027 | vol_ratio=1.00<1.2]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL GSHD: rank=0.265  reason=[momentum_rank=0.265<0.7 | above_5ma=+0.000 | vol_ratio=0.64<1.2]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL GPOR: rank=0.235  reason=[momentum_rank=0.235<0.7 | vol_ratio=0.94<1.2]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL AMPY: rank=0.206  reason=[momentum_rank=0.206<0.7 | above_5ma=+0.017 | vol_ratio=0.87<1.2]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL NCNO: rank=0.176  reason=[momentum_rank=0.176<0.7 | above_5ma=+0.010 | vol_ratio=1.00<1.2]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL PTLO: rank=0.147  reason=[momentum_rank=0.147<0.7]
+2026-12-18 18:19:54,139 INFO EVAL-FAIL CATO: rank=0.118  reason=[momentum_rank=0.118<0.7 | above_5ma=+0.003 | vol_ratio=0.21<1.2]
+2026-12-18 18:19:54,140 INFO EVAL-FAIL JACK: rank=0.088  reason=[momentum_rank=0.088<0.7 | vol_ratio=0.87<1.2]
+2026-12-18 18:19:54,140 INFO EVAL-FAIL TTGT: rank=0.059  reason=[momentum_rank=0.059<0.7 | above_5ma=+0.018 | vol_ratio=0.92<1.2]
+2026-12-18 18:19:54,140 INFO EVAL-FAIL LESL: rank=0.029  reason=[momentum_rank=0.029<0.7]
+2026-12-18 18:19:54,140 INFO --- 1 signals fired ---
+2026-12-18 18:19:54,141 INFO QUEUED  HLIO: rank=0.765  size=$895.40 → fill tomorrow at open
+2026-12-18 18:19:54,141 INFO 
+--------------------------------------------------------------
+  DATE         : 2026-12-18
+  CASH         : $    7,170.18
+  POSITION VAL : $    1,783.78
+  EQUITY       : $    8,953.96
+  OPEN POS     : 3 held  |  1 pending
+  DAILY P&L    : $      +61.19
+  TOTAL P&L    : $      +35.41  (-10.46%)
+  TRADES TODAY : 2
+--------------------------------------------------------------
