@@ -1,5 +1,5 @@
 {
-  "cash": 6273.887769367888,
+  "cash": 5379.101960567905,
   "initial_capital": 10000.0,
   "start_date": "2026-05-19",
   "open_positions": {
@@ -19,22 +19,22 @@
       "shares": 49.4280926341165,
       "entry_price": 17.993484541893007,
       "entry_date": "2026-12-18",
-      "peak_price": 18.170000076293945
+      "peak_price": 18.329999923706055
     },
     "HLIO": {
       "shares": 19.681577462758636,
       "entry_price": 45.49409408378601,
       "entry_date": "2026-12-21",
-      "peak_price": 45.49409408378601
+      "peak_price": 46.0099983215332
+    },
+    "ACAD": {
+      "shares": 48.33452502752176,
+      "entry_price": 18.493859541893006,
+      "entry_date": "2026-12-22",
+      "peak_price": 18.493859541893006
     }
   },
-  "pending_entries": [
-    {
-      "ticker": "ACAD",
-      "dollar_size": 893.8919168830995,
-      "atr_abs": 0.748
-    }
-  ],
+  "pending_entries": [],
   "cooldown_until": {
     "PLAY": "2026-11-27",
     "TBI": "2026-12-26",
