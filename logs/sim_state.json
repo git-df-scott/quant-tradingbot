@@ -13,28 +13,34 @@
       "shares": 148.10594366312063,
       "entry_price": 5.994492270946503,
       "entry_date": "2026-11-27",
-      "peak_price": 6.03000020980835
+      "peak_price": 6.039999961853027
     },
     "INVA": {
       "shares": 49.4280926341165,
       "entry_price": 17.993484541893007,
       "entry_date": "2026-12-18",
-      "peak_price": 18.329999923706055
+      "peak_price": 18.65999984741211
     },
     "HLIO": {
       "shares": 19.681577462758636,
       "entry_price": 45.49409408378601,
       "entry_date": "2026-12-21",
-      "peak_price": 46.0099983215332
+      "peak_price": 46.290000915527344
     },
     "ACAD": {
       "shares": 48.33452502752176,
       "entry_price": 18.493859541893006,
       "entry_date": "2026-12-22",
-      "peak_price": 18.670000076293945
+      "peak_price": 19.06999969482422
     }
   },
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "ticker": "MYGN",
+      "dollar_size": 901.4310991352385,
+      "atr_abs": 0.314
+    }
+  ],
   "cooldown_until": {
     "PLAY": "2026-11-27",
     "TBI": "2026-12-26",
