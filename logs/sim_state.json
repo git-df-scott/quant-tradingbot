@@ -1,5 +1,5 @@
 {
-  "cash": 5379.101960567905,
+  "cash": 4476.769430333531,
   "initial_capital": 10000.0,
   "start_date": "2026-05-19",
   "open_positions": {
@@ -19,28 +19,28 @@
       "shares": 49.4280926341165,
       "entry_price": 17.993484541893007,
       "entry_date": "2026-12-18",
-      "peak_price": 18.65999984741211
+      "peak_price": 18.729999542236328
     },
     "HLIO": {
       "shares": 19.681577462758636,
       "entry_price": 45.49409408378601,
       "entry_date": "2026-12-21",
-      "peak_price": 46.290000915527344
+      "peak_price": 46.630001068115234
     },
     "ACAD": {
       "shares": 48.33452502752176,
       "entry_price": 18.493859541893006,
       "entry_date": "2026-12-22",
-      "peak_price": 19.06999969482422
+      "peak_price": 19.100000381469727
+    },
+    "MYGN": {
+      "shares": 156.11014479435678,
+      "entry_price": 5.774327480912209,
+      "entry_date": "2026-12-28",
+      "peak_price": 5.774327480912209
     }
   },
-  "pending_entries": [
-    {
-      "ticker": "MYGN",
-      "dollar_size": 901.4310991352385,
-      "atr_abs": 0.314
-    }
-  ],
+  "pending_entries": [],
   "cooldown_until": {
     "PLAY": "2026-11-27",
     "TBI": "2026-12-26",
